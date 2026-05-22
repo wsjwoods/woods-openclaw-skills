@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Lantern"
+  short_description: "Query real-time Chinese stock and fund quotes with K-line data."
+  default_prompt: "查询 600036 和 001632 的实时估值，并给出近期 K 线摘要。"

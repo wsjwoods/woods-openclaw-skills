@@ -22,6 +22,24 @@ npx clawhub install wsjwoods/qianfan-usage
 
 ---
 
+### market-lantern
+
+查询股票、基金、指数、期货的实时行情和近期走势。
+
+```bash
+npx clawhub install wsjwoods/market-lantern
+```
+
+**功能：**
+- 查询 A 股、港股、美股指数、期货兼容行情
+- 查询基金实时估值和历史净值
+- 支持代码和中文名称模糊搜索
+- 输出近期 K 线或净值摘要数据
+
+详见 [market-lantern/README.md](./market-lantern/README.md)
+
+---
+
 ## License
 
 MIT

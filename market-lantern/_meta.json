@@ -1,0 +1,25 @@
+{
+  "name": "market-lantern",
+  "version": "1.0.0",
+  "description": "查询股票、基金、指数、期货的实时行情和近期走势",
+  "author": "wsjwoods",
+  "tags": [
+    "market",
+    "stock",
+    "fund",
+    "quotes",
+    "kline",
+    "china"
+  ],
+  "commands": [
+    {
+      "name": "market-lantern",
+      "description": "查询股票、基金、指数、期货行情",
+      "script": "scripts/market_query.py"
+    }
+  ],
+  "dependencies": {
+    "python3": ">=3.10"
+  },
+  "license": "MIT"
+}
